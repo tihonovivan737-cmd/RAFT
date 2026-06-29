@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+.venv/
+venv/
+
+# Large local datasets
+Train.json
+Test.json
+
+# Generated evaluation outputs
+results_*.csv
+
+# Training checkpoints and temporary artifacts
+raft/checkpoint-*/
+raft/**/optimizer.pt
+raft/**/scheduler.pt
+raft/**/rng_state.pth
+raft/**/trainer_state.json
+raft/**/training_args.bin

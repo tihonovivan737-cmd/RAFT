@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+peft
+trl
+bitsandbytes
+accelerate
+numpy
+pandas
+rouge-score
+bert-score
+ragas
+langchain-huggingface
